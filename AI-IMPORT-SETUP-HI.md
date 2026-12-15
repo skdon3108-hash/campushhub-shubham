@@ -8,12 +8,13 @@ AI parsing uses the OpenAI Responses API from the CampusHub server. You need an 
 
 ### Run locally
 
-In PowerShell, from the `campushub-app` folder, set the key in the current terminal and then start the server:
+In PowerShell, from the project folder, set the required admin password and optional AI key in the current terminal, then start the server:
 
 ```powershell
+$env:CAMPUSHUB_ADMIN_PASSWORD = 'your-long-random-admin-password'
 $env:OPENAI_API_KEY = 'your-api-key'
 $env:CAMPUSHUB_AI_MODEL = 'gpt-4.1-mini'
-.\Start-CampusHub.bat
+node server.js
 ```
 
 Do not paste the key into browser code, `app.js`, GitHub, or a committed file. Keep `.env` private if you use one.
