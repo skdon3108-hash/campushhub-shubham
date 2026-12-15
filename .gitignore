@@ -3,3 +3,4 @@ data.backup-*.json
 *.log
 node_modules/
 .env
+student-roster.csv
